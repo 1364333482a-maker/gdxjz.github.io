@@ -1,1 +1,0 @@
-# gdxjz.github.io
